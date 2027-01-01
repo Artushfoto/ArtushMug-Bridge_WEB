@@ -97,7 +97,7 @@ Tag Locally (ArtushVision AI / Lightroom) ➔ Select PC &amp; SmugMug Folders �
 
 - [Explore All Artush Travel, Photo &amp; Microstock Tools](https://software.artushfoto.eu)
 - [ArtushVision AI – AI Metadata &amp; Microstock Workstation](https://vision.artushfoto.eu)
-- [Artush GPX Tracker – Free Android GPS Logger for Photographers](https://tracker.artushfoto.eu)
+- [Artush GPX Tracker – Free Android GPS Logger for Photographers](https://gpxtracker.artushfoto.eu)
 - [Contact Support (support@artushfoto.eu)](mailto:support@artushfoto.eu?subject=ArtushMug%20Bridge)
 
 ---
