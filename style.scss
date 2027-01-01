@@ -1,0 +1,218 @@
+---
+---
+@import "jekyll-theme-primer";
+
+header, .page-header, .site-header, footer, .site-footer, .footer {
+  display: none !important;
+}
+
+// --------------------------------------------------------
+// STICKY TOP NAVIGATION (matching ArtushVision AI style)
+// --------------------------------------------------------
+.av-topnav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #d0d7de;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+}
+
+.av-topnav-inner {
+  max-width: 1012px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.av-brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1e2935 !important;
+  text-decoration: none !important;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+
+.av-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.av-nav-links a {
+  color: #24292f !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.av-nav-links a:hover {
+  color: #0969da !important;
+}
+
+.av-nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.av-nav-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.av-nav-btn:hover {
+  opacity: 0.92;
+}
+
+.av-nav-btn-hub {
+  background-color: #f6f8fa;
+  color: #24292f !important;
+  border: 1px solid #d0d7de;
+}
+
+.av-nav-btn-dl {
+  background-color: #0969da;
+  color: #ffffff !important;
+}
+
+// --------------------------------------------------------
+// MAIN H1 HERO CARD (same visual language as Alamy Supertagger)
+// --------------------------------------------------------
+.markdown-body h1 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  line-height: 1.3;
+  background: linear-gradient(145deg, #2a3746 0%, #1e2935 100%);
+  padding: 28px 24px;
+  margin-top: 12px;
+  margin-bottom: 28px;
+  border-radius: 12px;
+  border: 1px solid #141c24;
+  border-bottom: 4px solid #0969da;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15),
+              0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.hero-brand-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: -10px 0 22px 0;
+}
+
+.hero-meta-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.meta-pill {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ddf4ff;
+  color: #0969da;
+}
+
+.meta-pill-green {
+  background: #dafbe1;
+  color: #1a7f37;
+}
+
+.notice-box {
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-left: 4px solid #0969da;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.status-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.status-ok { background: #dafbe1; color: #1a7f37; }
+.status-diff { background: #ffebe9; color: #cf222e; }
+.status-missing { background: #fff1e5; color: #bc4c00; }
+
+// --------------------------------------------------------
+// DARK MODE
+// --------------------------------------------------------
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+  }
+
+  .av-topnav {
+    background-color: rgba(13, 17, 23, 0.94);
+    border-bottom-color: #30363d;
+  }
+
+  .av-brand {
+    color: #f0f6fc !important;
+  }
+
+  .av-nav-links a {
+    color: #c9d1d9 !important;
+  }
+
+  .av-nav-links a:hover {
+    color: #58a6ff !important;
+  }
+
+  .av-nav-btn-hub {
+    background-color: #161b22;
+    color: #c9d1d9 !important;
+    border-color: #30363d;
+  }
+
+  .meta-pill {
+    background: rgba(56, 139, 253, 0.16);
+    color: #79c0ff;
+  }
+
+  .meta-pill-green {
+    background: rgba(46, 160, 67, 0.18);
+    color: #3fb950;
+  }
+
+  .notice-box {
+    background: #161b22;
+    border-color: #30363d;
+    border-left-color: #58a6ff;
+    color: #c9d1d9;
+  }
+
+  .status-ok { background: rgba(46, 160, 67, 0.2); color: #3fb950; }
+  .status-diff { background: rgba(248, 81, 73, 0.2); color: #ff7b72; }
+  .status-missing { background: rgba(219, 109, 40, 0.2); color: #ffa657; }
+}

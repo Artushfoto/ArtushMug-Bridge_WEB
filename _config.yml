@@ -1,0 +1,34 @@
+# --- _config.yml ---
+title: "ArtushMug Bridge | SmugMug Metadata & File Synchronizer"
+name: "ArtushMug Bridge"
+description: "Two-way photo and video metadata & file synchronizer between your local archive and SmugMug web galleries."
+lang: en
+url: "https://artushfoto.github.io"
+baseurl: "/ArtushMug-Bridge_WEB"
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .github/
+  - _local_preview/
+  - README.md
+
+google_analytics: "G-KCZWMGZFJ5"
+
+twitter:
+  card: summary_large_image
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
