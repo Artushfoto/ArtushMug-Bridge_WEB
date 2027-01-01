@@ -3,8 +3,8 @@ title: "ArtushMug Bridge | SmugMug Metadata & File Synchronizer"
 name: "ArtushMug Bridge"
 description: "Two-way photo and video metadata & file synchronizer between your local archive and SmugMug web galleries."
 lang: en
-url: "https://artushfoto.github.io"
-baseurl: "/ArtushMug-Bridge_WEB"
+url: "https://mugbridge.artushfoto.eu"
+baseurl: ""
 
 markdown: kramdown
 highlighter: rouge
