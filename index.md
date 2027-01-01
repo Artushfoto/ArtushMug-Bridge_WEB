@@ -47,11 +47,18 @@ Before signing in for the first time, you need your own personal **SmugMug API K
 1. **Sign in to SmugMug:** Log in to your SmugMug account in your web browser.
 2. **Apply for an API Key:** Open the official SmugMug Developer application page:  
    👉 [**https://api.smugmug.com/api/developer/apply**](https://api.smugmug.com/api/developer/apply)
-3. **Fill Out the Short Form:**
-   - **App Name:** e.g. `ArtushMug Bridge Personal` (any name you recognize).
-   - **App Description / Purpose:** e.g. `Personal desktop tool to synchronize photo metadata (keywords, titles, captions) between local PC and my SmugMug galleries.`
-   - **Callback URL:** Leave empty or enter `oob` (ArtushMug Bridge uses the out-of-band 6-digit PIN flow).
-   - Accept the SmugMug API Terms of Use and submit the form.
+3. **Fill Out the Form Exactly Like This:**
+
+   | Form Field | Recommended Value |
+   | :--- | :--- |
+   | **Name** | `ArtushMug Bridge Personal` *(or any name you recognize)* |
+   | **Type** | **Desktop** *(or Desktop Application)* |
+   | **Platform** | **Windows** |
+   | **Use** | **Personal** *(non-commercial personal gallery management)* |
+   | **Description** | `Personal Windows desktop tool (ArtushMug Bridge) used to synchronize photo & video metadata (titles, descriptions, keywords) and missing files between my local archive and my own SmugMug galleries via SmugMug API v2.` |
+
+   - Check **"I have read and agree to the SmugMug API terms and conditions."** and click **APPLY**.
+   - *(If an optional **Callback URL** field appears in your API Key settings later, leave it empty or set it to `oob` — ArtushMug Bridge uses the out-of-band 6-digit PIN flow.)*
 4. **Copy Your API Key & API Secret:**
    - Once approved (typically instant or within a short time), open your **SmugMug Account Settings → Privacy / API Keys** (or the confirmation page) and copy both your **API Key** and **API Secret**.
    - Keep your **API Secret** private — do not share it publicly.
