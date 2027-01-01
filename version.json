@@ -1,0 +1,7 @@
+{
+  "version": "2026.1.069",
+  "release_date": "2027-01-01",
+  "download_url": "https://mugbridge.artushfoto.eu",
+  "changelog_cz": "Podpora CZ/EN lokalizace, synchronizace videí (MP4/MOV), oddělený Sync Metadat a Sync Souborů s ETA, ruční párování složek a nové logo.",
+  "changelog_en": "CZ/EN localization, video sync support (MP4/MOV), separated Metadata & Files sync with ETA, manual folder pairing, and new app icon."
+}
