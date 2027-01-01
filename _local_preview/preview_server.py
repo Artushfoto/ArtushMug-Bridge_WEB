@@ -128,6 +128,7 @@ def render_md_page(md_path: Path) -> bytes:
         <a href="/" class="av-brand">ArtushMug Bridge</a>
         <div class="av-nav-links">
           <a href="#1-key-features--capabilities">Features</a>
+          <a href="#how-to-get-a-smugmug-api-key--secret">API Key</a>
           <a href="#2-installation--smugmug-oauth-setup">Setup</a>
           <a href="#3-sync-modes--status-reference">Sync Modes</a>
           <a href="#5-recommended-synchronization-workflow">Workflow</a>

@@ -40,14 +40,32 @@ Whether you are updating SEO keywords across thousands of portfolio images or ch
 
 ArtushMug Bridge is a standalone Windows desktop application (built with PySide6 / Qt6 and bundled with ExifTool).
 
+### How to Get a SmugMug API Key & Secret
+
+Before signing in for the first time, you need your own personal **SmugMug API Key** and **API Secret** (included free with any active SmugMug account):
+
+1. **Sign in to SmugMug:** Log in to your SmugMug account in your web browser.
+2. **Apply for an API Key:** Open the official SmugMug Developer application page:  
+   👉 [**https://api.smugmug.com/api/developer/apply**](https://api.smugmug.com/api/developer/apply)
+3. **Fill Out the Short Form:**
+   - **App Name:** e.g. `ArtushMug Bridge Personal` (any name you recognize).
+   - **App Description / Purpose:** e.g. `Personal desktop tool to synchronize photo metadata (keywords, titles, captions) between local PC and my SmugMug galleries.`
+   - **Callback URL:** Leave empty or enter `oob` (ArtushMug Bridge uses the out-of-band 6-digit PIN flow).
+   - Accept the SmugMug API Terms of Use and submit the form.
+4. **Copy Your API Key & API Secret:**
+   - Once approved (typically instant or within a short time), open your **SmugMug Account Settings → Privacy / API Keys** (or the confirmation page) and copy both your **API Key** and **API Secret**.
+   - Keep your **API Secret** private — do not share it publicly.
+
+### Connecting ArtushMug Bridge to SmugMug
+
 1. **Launch ArtushMug Bridge** on Windows 10 / 11 (64-bit).
-2. **Open API Settings:** Click **API Settings** in the top navigation bar and enter your SmugMug **API Key** and **API Secret** (obtainable from your SmugMug developer account).
-3. **Authorize via Browser (OAuth 1.0a PIN):** Click **Sign in via Browser (Get PIN)**. Your browser opens the official SmugMug authorization page and returns a **6-digit PIN**.
+2. **Open API Settings:** Click **API Settings** in the top navigation bar and paste your SmugMug **API Key** and **API Secret**.
+3. **Authorize via Browser (OAuth 1.0a PIN):** Click **Sign in via Browser (Get PIN)**. Your browser opens the official SmugMug authorization page — approve access and copy the **6-digit PIN**.
 4. **Confirm PIN:** Paste the 6-digit PIN back into ArtushMug Bridge and click **Confirm PIN & Authorize**. The top status indicator switches to **● Signed In**.
-5. **External Tools (Optional):** ExifTool is detected automatically from the application folder or system `PATH`. You can also configure a custom path to `exiftool.exe` or `ffmpeg.exe` in **Tools Settings**.
+5. **External Tools (Optional):** ExifTool is detected automatically from the application folder or system `PATH`. You can also configure a custom path to `exiftool.exe` or `ffmpeg.exe` via the gear icon (**Tools Settings**).
 
 <div class="notice-box">
-  <strong>Privacy Note:</strong> ArtushMug Bridge runs 100% locally on your Windows PC. Your credentials and OAuth tokens are stored only in local config files next to the application, and the app communicates exclusively with official SmugMug API endpoints (<code>api.smugmug.com</code> and <code>upload.smugmug.com</code>).
+  <strong>Privacy &amp; Security Note:</strong> ArtushMug Bridge runs 100% locally on your Windows PC. Your API credentials and OAuth tokens are encrypted using native <strong>Windows DPAPI</strong> (bound to your Windows user account) in a local file next to the application, and the app communicates exclusively with official SmugMug API endpoints (<code>api.smugmug.com</code> and <code>upload.smugmug.com</code>).
 </div>
 
 ---
